@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coast Custom Roofing | Salinas &amp; Monterey County Roofing</title>
+  <style>
+    :root { --navy:#0f172a; --slate:#334155; --accent:#ea580c; --bg:#f8fafc; --card:#ffffff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--navy); background:var(--bg); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .brand { font-size:1.25rem; font-weight:700; letter-spacing:-0.02em; }
+    .badge { font-size:0.8rem; background:rgba(255,255,255,0.12); padding:4px 10px; border-radius:999px; color:#e2e8f0; }
+    .hero { background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%); color:#fff; padding:72px 24px; text-align:center; }
+    .hero h1 { font-size:clamp(2rem,4vw,3rem); max-width:760px; margin:0 auto 16px; line-height:1.15; }
+    .hero p { max-width:620px; margin:0 auto 28px; color:#cbd5e1; font-size:1.1rem; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 28px; border-radius:8px; font-weight:600; text-decoration:none; border:none; cursor:pointer; font-size:1rem; }
+    .btn:hover { background:#c2410c; }
+    .btn-outline { background:transparent; border:1.5px solid #94a3b8; color:#fff; margin-left:10px; }
+    .container { max-width:1040px; margin:0 auto; padding:56px 24px; }
+    h2 { font-size:1.75rem; margin-bottom:24px; text-align:center; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(15,23,42,0.06); }
+    .card h3 { font-size:1.1rem; margin-bottom:8px; color:var(--navy); }
+    .card p { color:var(--slate); font-size:0.95rem; }
+    .stars { color:#f59e0b; font-size:1.05rem; margin-bottom:8px; }
+    .reviewer { margin-top:12px; font-weight:600; font-size:0.88rem; color:#475569; }
+    .cta-box { background:var(--navy); color:#fff; border-radius:16px; padding:40px 24px; text-align:center; }
+    .cta-box p { color:#cbd5e1; margin:10px 0 22px; }
+    footer { text-align:center; padding:28px 24px; color:#64748b; font-size:0.88rem; }
+    .modal-bg { display:none; position:fixed; inset:0; background:rgba(15,23,42,0.65); align-items:center; justify-content:center; padding:16px; z-index:50; }
+    .modal { background:#fff; border-radius:14px; max-width:460px; width:100%; padding:28px; position:relative; }
+    .modal h3 { margin-bottom:14px; }
+    .modal label { display:block; font-size:0.85rem; font-weight:600; margin:10px 0 4px; color:var(--slate); }
+    .modal input,.modal textarea { width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:0.95rem; }
+    .close { position:absolute; top:14px; right:16px; background:none; border:none; font-size:1.4rem; cursor:pointer; color:#64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">Coast Custom Roofing</div>
+      <div class="badge">CA CSLB #1015006 · Bonded &amp; Insured</div>
+    </div>
+    <div>
+      <a href="tel:+18315789436" class="btn" style="padding:10px 18px;font-size:0.9rem;">Call (831) 578-9436</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Trusted Residential &amp; Commercial Roofing in Monterey County</h1>
+    <p>Family-owned in Salinas. Led by Pedro Escamilla — transparent pricing, clean job sites, and quality installations across shingles, tile, metal, and flat PVC/TPO roofs.</p>
+    <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    <a href="tel:+18315789436" class="btn btn-outline">(831) 578-9436</a>
+  </section>
+
+  <section class="container">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Full Roof Replacement</h3>
+        <p>Asphalt &amp; composition shingles, tile, wood shake, and standing-seam metal roofs built for coastal California weather.</p>
+      </div>
+      <div class="card">
+        <h3>Flat &amp; Low-Slope (PVC / TPO)</h3>
+        <p>Durable PVC roll and TPO membrane systems for residential and commercial properties with long-term leak protection.</p>
+      </div>
+      <div class="card">
+        <h3>Skylights, Chimneys &amp; Repairs</h3>
+        <p>Fast leak diagnostics, skylight replacement, chimney box rebuilds, and storm-damage roof repairs.</p>
+      </div>
+      <div class="card">
+        <h3>Gutters &amp; Sheet Metal</h3>
+        <p>Custom-fabricated gutters, downspouts, and flashing installed cleanly in one coordinated visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <h2>What Local Homeowners Say (5.0 ★ Google)</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p>"Really impressed with Pedro and his crew, they did a fantastic job on the roof for my house! Very easy to communicate with... Pedro was super reasonable and transparent about prices and options."</p>
+        <div class="reviewer">— Nicolle Holt · Google Review</div>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p>"Changed our roof with a new PVC roll material with high quality and on time. He responded to our calls every time by showing up and taking care of issues perfectly."</p>
+        <div class="reviewer">— Hoseyn Rahbar · Google Review</div>
+      </div>
+      <div class="card">
+        <div class="stars">★★★★★</div>
+        <p>"Pedro fulfilled every aspect of his contractual responsibility, and then some. His workers were friendly, courteous, and knowledgeable. My new roof and gutters are the talk of the neighborhood."</p>
+        <div class="reviewer">— Michael C. · South Salinas</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <div class="cta-box">
+      <h2>Need a Roof Inspection or Free Estimate?</h2>
+      <p>Serving Salinas, Monterey, Pacific Grove, Carmel, Seaside &amp; Marina.</p>
+      <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    </div>
+  </section>
+
+  <footer>
+    Coast Custom Roofing · 19875 Plainview Dr, Salinas, CA 93907 · (831) 578-9436 · CSLB #1015006
+  </footer>
+
+  <div class="modal-bg" id="estModal">
+    <div class="modal">
+      <button class="close" onclick="document.getElementById('estModal').style.display='none'">&times;</button>
+      <h3>Request a Free Estimate</h3>
+      <form onsubmit="event.preventDefault(); alert('Estimate request preview submitted! Call (831) 578-9436 or email coastcustomroofing@gmail.com.'); document.getElementById('estModal').style.display='none';">
+        <label>Your Name</label><input type="text" required placeholder="John Smith" />
+        <label>Phone or Email</label><input type="text" required placeholder="(831) 555-0199" />
+        <label>City / Project Details</label><textarea rows="3" placeholder="Roof leak repair / full re-roof in Monterey..."></textarea>
+        <button class="btn" style="width:100%;margin-top:16px;" type="submit">Send Request</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

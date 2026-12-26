@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D C Roofing | Monterey, CA Roofing Contractor</title>
+  <style>
+    :root { --navy:#111827; --slate:#4b5563; --accent:#2563eb; --bg:#f9fafb; --card:#ffffff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--navy); background:var(--bg); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .brand { font-size:1.25rem; font-weight:700; }
+    .badge { font-size:0.8rem; background:rgba(255,255,255,0.12); padding:4px 10px; border-radius:999px; color:#e5e7eb; }
+    .hero { background:linear-gradient(135deg,#111827 0%,#1f2937 100%); color:#fff; padding:72px 24px; text-align:center; }
+    .hero h1 { font-size:clamp(2rem,4vw,3rem); max-width:740px; margin:0 auto 16px; line-height:1.15; }
+    .hero p { max-width:600px; margin:0 auto 28px; color:#d1d5db; font-size:1.1rem; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 28px; border-radius:8px; font-weight:600; text-decoration:none; border:none; cursor:pointer; font-size:1rem; }
+    .btn:hover { background:#1d4ed8; }
+    .btn-outline { background:transparent; border:1.5px solid #9ca3af; color:#fff; margin-left:10px; }
+    .container { max-width:1040px; margin:0 auto; padding:56px 24px; }
+    h2 { font-size:1.75rem; margin-bottom:24px; text-align:center; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+    .card h3 { font-size:1.1rem; margin-bottom:8px; }
+    .card p { color:var(--slate); font-size:0.95rem; }
+    .cta-box { background:var(--navy); color:#fff; border-radius:16px; padding:40px 24px; text-align:center; }
+    .cta-box p { color:#d1d5db; margin:10px 0 22px; }
+    footer { text-align:center; padding:28px 24px; color:#6b7280; font-size:0.88rem; }
+    .modal-bg { display:none; position:fixed; inset:0; background:rgba(17,24,39,0.65); align-items:center; justify-content:center; padding:16px; z-index:50; }
+    .modal { background:#fff; border-radius:14px; max-width:460px; width:100%; padding:28px; position:relative; }
+    .modal label { display:block; font-size:0.85rem; font-weight:600; margin:10px 0 4px; color:var(--slate); }
+    .modal input,.modal textarea { width:100%; padding:10px 12px; border:1px solid #d1d5db; border-radius:8px; font-size:0.95rem; }
+    .close { position:absolute; top:14px; right:16px; background:none; border:none; font-size:1.4rem; cursor:pointer; color:#6b7280; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">D C Roofing</div>
+      <div class="badge">Monterey, CA · CSLB #916658 · 30+ Years Experience</div>
+    </div>
+    <div>
+      <a href="tel:+18319151651" class="btn" style="padding:10px 18px;font-size:0.9rem;">Call (831) 915-1651</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Quality Roofing at an Affordable Price in Monterey</h1>
+    <p>Over 30 years of hands-on roofing experience serving Monterey Peninsula homeowners. Licensed, bonded, and focused on dependable workmanship.</p>
+    <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    <a href="tel:+18319151651" class="btn btn-outline">(831) 915-1651</a>
+  </section>
+
+  <section class="container">
+    <h2>Roofing Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Roof Replacement &amp; Re-Roofing</h3>
+        <p>Complete tear-offs and new shingle, tile, or flat roof installations built for coastal wind and fog.</p>
+      </div>
+      <div class="card">
+        <h3>Leak Detection &amp; Repairs</h3>
+        <p>Fast, affordable fixes for active roof leaks, damaged flashing, and storm wear before water spreads.</p>
+      </div>
+      <div class="card">
+        <h3>Roof Inspections &amp; Maintenance</h3>
+        <p>Honest roof condition checks for Monterey homeowners and property managers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <h2>Why Monterey Homeowners Call D C Roofing</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>30+ Years Experience</h3>
+        <p>Licensed California C-39 contractor (#916658, active since 2008) with decades of local Peninsula work.</p>
+      </div>
+      <div class="card">
+        <h3>Straightforward Pricing</h3>
+        <p>No inflated sales pitch — clear scope, fair pricing, and direct communication.</p>
+      </div>
+      <div class="card">
+        <h3>Google Reviews</h3>
+        <p>Ready to showcase verified customer testimonials and before/after project photos right here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <div class="cta-box">
+      <h2>Get Your Free Monterey Roof Estimate</h2>
+      <p>920 Wainwright St, Monterey, CA 93940 · Serving Monterey, Pacific Grove, Pebble Beach &amp; Carmel.</p>
+      <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    </div>
+  </section>
+
+  <footer>
+    D C Roofing · 920 Wainwright St, Monterey, CA 93940 · (831) 915-1651 · CSLB #916658
+  </footer>
+
+  <div class="modal-bg" id="estModal">
+    <div class="modal">
+      <button class="close" onclick="document.getElementById('estModal').style.display='none'">&times;</button>
+      <h3>Request a Free Estimate</h3>
+      <form onsubmit="event.preventDefault(); alert('Estimate request preview submitted! Call (831) 915-1651 or email stoagie1369@hotmail.com.'); document.getElementById('estModal').style.display='none';">
+        <label>Your Name</label><input type="text" required placeholder="Jane Doe" />
+        <label>Phone or Email</label><input type="text" required placeholder="(831) 555-0142" />
+        <label>Project Details</label><textarea rows="3" placeholder="Roof inspection or repair in Monterey..."></textarea>
+        <button class="btn" style="width:100%;margin-top:16px;" type="submit">Send Request</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

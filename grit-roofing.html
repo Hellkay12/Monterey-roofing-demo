@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grit Roofing | Salinas, CA Licensed Roofing</title>
+  <style>
+    :root { --navy:#18181b; --slate:#52525b; --accent:#d97706; --bg:#fafafa; --card:#ffffff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--navy); background:var(--bg); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .brand { font-size:1.25rem; font-weight:700; }
+    .badge { font-size:0.8rem; background:rgba(255,255,255,0.12); padding:4px 10px; border-radius:999px; color:#e4e4e7; }
+    .hero { background:linear-gradient(135deg,#18181b 0%,#27272a 100%); color:#fff; padding:72px 24px; text-align:center; }
+    .hero h1 { font-size:clamp(2rem,4vw,3rem); max-width:740px; margin:0 auto 16px; line-height:1.15; }
+    .hero p { max-width:600px; margin:0 auto 28px; color:#d4d4d8; font-size:1.1rem; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 28px; border-radius:8px; font-weight:600; text-decoration:none; border:none; cursor:pointer; font-size:1rem; }
+    .btn:hover { background:#b45309; }
+    .btn-outline { background:transparent; border:1.5px solid #a1a1aa; color:#fff; margin-left:10px; }
+    .container { max-width:1040px; margin:0 auto; padding:56px 24px; }
+    h2 { font-size:1.75rem; margin-bottom:24px; text-align:center; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+    .card h3 { font-size:1.1rem; margin-bottom:8px; }
+    .card p { color:var(--slate); font-size:0.95rem; }
+    .cta-box { background:var(--navy); color:#fff; border-radius:16px; padding:40px 24px; text-align:center; }
+    .cta-box p { color:#d4d4d8; margin:10px 0 22px; }
+    footer { text-align:center; padding:28px 24px; color:#71717a; font-size:0.88rem; }
+    .modal-bg { display:none; position:fixed; inset:0; background:rgba(24,24,27,0.65); align-items:center; justify-content:center; padding:16px; z-index:50; }
+    .modal { background:#fff; border-radius:14px; max-width:460px; width:100%; padding:28px; position:relative; }
+    .modal label { display:block; font-size:0.85rem; font-weight:600; margin:10px 0 4px; color:var(--slate); }
+    .modal input,.modal textarea { width:100%; padding:10px 12px; border:1px solid #d4d4d8; border-radius:8px; font-size:0.95rem; }
+    .close { position:absolute; top:14px; right:16px; background:none; border:none; font-size:1.4rem; cursor:pointer; color:#71717a; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">Grit Roofing</div>
+      <div class="badge">Salinas, CA · CSLB #1160365 · Bonded &amp; Insured</div>
+    </div>
+    <div>
+      <a href="tel:+18312027037" class="btn" style="padding:10px 18px;font-size:0.9rem;">Call (831) 202-7037</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Dependable Residential Roofing in Salinas &amp; Monterey County</h1>
+    <p>Family-owned, licensed, bonded &amp; insured. Clear communication (English &amp; Español) and quality workmanship built to protect your home.</p>
+    <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    <a href="tel:+18312027037" class="btn btn-outline">(831) 202-7037</a>
+  </section>
+
+  <section class="container">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Residential Re-Roofing</h3>
+        <p>Complete shingle and residential roof replacements with clean tear-off and reliable scheduling.</p>
+      </div>
+      <div class="card">
+        <h3>Roof Repairs &amp; Leak Fixes</h3>
+        <p>Prompt diagnosis and lasting repairs for missing shingles, flashing issues, and storm damage.</p>
+      </div>
+      <div class="card">
+        <h3>Licensed, Bonded &amp; Insured</h3>
+        <p>Active California C-39 license (#1160365), $25,000 contractor bond, and full Workers' Comp coverage.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <h2>Customer Reviews</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Verified Local Contractor</h3>
+        <p>Newly licensed in 2026 in Salinas — this section is ready to pull in your first 5-star Google reviews automatically as jobs wrap up.</p>
+      </div>
+      <div class="card">
+        <h3>Se Habla Español</h3>
+        <p>Clear, direct communication in English and Spanish from initial estimate to final cleanup.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top:0;">
+    <div class="cta-box">
+      <h2>Schedule Your Free Roof Estimate</h2>
+      <p>556 Cascade Circle, Salinas, CA 93906 · Serving Salinas &amp; Monterey Peninsula.</p>
+      <button class="btn" onclick="document.getElementById('estModal').style.display='flex'">Get an Estimate</button>
+    </div>
+  </section>
+
+  <footer>
+    Grit Roofing · Hector Uriel Munguia · Salinas, CA 93906 · (831) 202-7037 · CSLB #1160365
+  </footer>
+
+  <div class="modal-bg" id="estModal">
+    <div class="modal">
+      <button class="close" onclick="document.getElementById('estModal').style.display='none'">&times;</button>
+      <h3>Request a Free Estimate</h3>
+      <form onsubmit="event.preventDefault(); alert('Estimate request preview submitted! Call (831) 202-7037 or email daisy.gritroofing@gmail.com.'); document.getElementById('estModal').style.display='none';">
+        <label>Your Name</label><input type="text" required placeholder="Maria Garcia" />
+        <label>Phone or Email</label><input type="text" required placeholder="(831) 555-0188" />
+        <label>Project Details</label><textarea rows="3" placeholder="Roof estimate in Salinas..."></textarea>
+        <button class="btn" style="width:100%;margin-top:16px;" type="submit">Send Request</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
