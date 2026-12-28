@@ -407,6 +407,8 @@ window.TEXTBACK = [{"k": "event", "t": "Saturday · 4:15 PM — phones closed"},
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
   function money(n){ return '$' + Math.round(n).toLocaleString('en-US'); }
   function r50(n){ return Math.round(n/50)*50; }
+  function r50dn(n){ return Math.floor(n/50)*50; }
+  function r50up(n){ return Math.ceil(n/50)*50; }
 
   function showStep(n){
     steps.forEach(function(el,i){ el.classList.toggle('on', i === n-1); });
@@ -485,7 +487,7 @@ window.TEXTBACK = [{"k": "event", "t": "Saturday · 4:15 PM — phones closed"},
     var svc = Q.services[st.svc];
     var f = 1;
     if (svc.sized !== false && st.size >= 0) f = Q.sizes[st.size].f;
-    var low = r50(svc.low * f), high = r50(svc.high * f);
+    var low = r50dn(svc.low * f), high = r50up(svc.high * f);
     var sizeLabel = (svc.sized === false) ? 'standard job' : Q.sizes[st.size].label;
 
     $('rRange').textContent = money(low) + ' – ' + money(high);
