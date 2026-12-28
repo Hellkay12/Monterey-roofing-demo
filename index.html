@@ -3,30 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Monterey County Roofing — Demo Sites</title>
+  <title>Monterey County Local Business — Demo Sites</title>
   <style>
-    :root { --navy:#0f172a; --slate:#475569; --accent:#ea580c; --bg:#f8fafc; --card:#ffffff; }
+    :root { --navy:#0f172a; --slate:#475569; --accent:#ea580c; --bg:#f8fafc; --card:#ffffff; --line:#e2e8f0; }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--navy); background:var(--bg); line-height:1.6; }
     header { background:var(--navy); color:#fff; padding:28px 24px; text-align:center; }
     header h1 { font-size:1.5rem; letter-spacing:-0.02em; }
     header p { color:#cbd5e1; font-size:0.95rem; margin-top:6px; }
-    main { max-width:960px; margin:0 auto; padding:48px 24px; }
+    main { max-width:980px; margin:0 auto; padding:40px 24px 24px; }
+    .group { font-size:1.05rem; letter-spacing:.08em; text-transform:uppercase; color:#64748b; margin:8px 0 14px; }
+    .group:not(:first-child) { margin-top:44px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
-    .card { background:var(--card); padding:26px; border-radius:12px; box-shadow:0 2px 10px rgba(15,23,42,0.06); display:flex; flex-direction:column; gap:10px; }
-    .card h2 { font-size:1.15rem; }
-    .card p { color:var(--slate); font-size:0.95rem; flex:1; }
-    .btn { display:inline-block; background:var(--accent); color:#fff; padding:12px 20px; border-radius:8px; font-weight:600; text-decoration:none; text-align:center; }
+    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(15,23,42,0.06); display:flex; flex-direction:column; gap:10px; border:1px solid var(--line); }
+    .card h2 { font-size:1.12rem; letter-spacing:-0.01em; }
+    .card .tag { font-size:0.82rem; font-weight:700; color:#b45309; }
+    .card p { color:var(--slate); font-size:0.94rem; flex:1; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; padding:11px 18px; border-radius:8px; font-weight:600; text-decoration:none; text-align:center; }
     .btn:hover { background:#c2410c; }
     footer { text-align:center; padding:28px 24px; color:#64748b; font-size:0.85rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Monterey County Roofing — Demo Sites</h1>
-    <p>Preview builds of sample websites for three local roofing companies.</p>
+    <h1>Monterey County Local Business — Demo Sites</h1>
+    <p>Sample websites built for local businesses · Demo previews, not their official sites</p>
   </header>
   <main>
+    <div class="group">Local service · Instant Quote + Missed-Call Text-Back</div>
+    <div class="grid">
+      <div class="card">
+        <h2>Acoustic Air, Inc.</h2>
+        <div class="tag">HVAC · Salinas · 5.0 ★ (80)</div>
+        <p>Instant HVAC quote calculator, after-hours missed-call text-back and service overview.</p>
+        <a class="btn" href="local-services/acoustic-air.html">Open demo</a>
+      </div>
+      <div class="card">
+        <h2>Silverstone Landscaping &amp; Tree Service</h2>
+        <div class="tag">Landscaping &amp; Tree · Salinas / Monterey · 4.8 ★ (58)</div>
+        <p>Instant landscaping &amp; tree quote calculator, missed-call text-back and service overview.</p>
+        <a class="btn" href="local-services/silverstone-landscaping.html">Open demo</a>
+      </div>
+      <div class="card">
+        <h2>Landmark Plumbing, Inc.</h2>
+        <div class="tag">Plumbing · Monterey · 4.9 ★ (178)</div>
+        <p>Instant plumbing estimate calculator, 24/7 missed-call text-back and service overview.</p>
+        <a class="btn" href="local-services/landmark-plumbing.html">Open demo</a>
+      </div>
+      <div class="card">
+        <h2>Ferrante's Steam Carpet Cleaning</h2>
+        <div class="tag">Carpet &amp; Upholstery · Monterey · 5.0 ★ (403)</div>
+        <p>Instant carpet-cleaning quote calculator, missed-call text-back and service overview.</p>
+        <a class="btn" href="local-services/ferrantes-carpet-cleaning.html">Open demo</a>
+      </div>
+    </div>
+
+    <div class="group">Roofing · Estimate demo sites</div>
     <div class="grid">
       <div class="card">
         <h2>Coast Custom Roofing</h2>
